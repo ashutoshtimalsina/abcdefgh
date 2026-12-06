@@ -1,1 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>My Team Website</h1>
+  <button onclick="connectBackend()">Test Backend Connection</button>
+  <p id="output">Waiting...</p>
 
+  <script>
+    async function connectBackend() {
+      // Replace the URL below with your forwarded port 5000 link in Step 3
+      const response = await fetch("BACKEND_URL_HERE/api/hello");
+      const data = await response.json();
+      document.getElementById("output").innerText = data.message;
+    }
+  </script>
+</body>
+</html>
